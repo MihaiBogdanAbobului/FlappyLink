@@ -3,18 +3,15 @@ using UnityEngine;
 public class FlyingScript : MonoBehaviour
 
 {
-    private Rigidbody2D PhysiqueJoueur;
-    public float VitesseJoueur;
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        PhysiqueJoueur = GetComponent<Rigidbody2D>();
-    }
+    [SerializeField] private Rigidbody2D PhysiqueJoueur;
+    [SerializeField] private float VitesseSautJoueur;
 
     // Update is called once per frame
     void Update()
     {
-        
+        if (Input.GetKey(KeyCode.Space))
+        {
+            PhysiqueJoueur.linearVelocityY = VitesseSautJoueur;
+        }
     }
 }
