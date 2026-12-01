@@ -1195,6 +1195,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: edc8b660fa287486e8d778dd34b54ea7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScoreScript
+  scoreText: {fileID: 851729607}
 --- !u!1 &975765437
 GameObject:
   m_ObjectHideFlags: 0
